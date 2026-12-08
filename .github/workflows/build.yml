@@ -2,9 +2,11 @@ name: Build Geode Mod
 
 on:
   push:
-    branches: [ main, master, tomasmarzano-patch-1 ]
+    branches: [ main, master ]
   workflow_dispatch:
 
 jobs:
   build:
     uses: geode-sdk/build-geode-mod/.github/workflows/build.yml@main
+    with:
+      platforms: [ android64 ]
