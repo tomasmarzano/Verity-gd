@@ -1,14 +1,10 @@
-{
-	"geode": "5.11.2",
-	"gd": {
-		"android": "2.2081"
-	},
-	"id": "tomasmarzano.verity",
-	"name": "Verity",
-	"version": "v1.0.0",
-	"developer": "Tomas Marzano",
-	"description": "La entidad Verity dentro de Geometry Dash.",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	}
-}
+name: Build Geode Mod
+
+on:
+  push:
+    branches: [ main, master, tomasmarzano-patch-1 ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    uses: geode-sdk/build-geode-mod/.github/workflows/build.yml@main
